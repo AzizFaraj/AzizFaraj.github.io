@@ -9,8 +9,8 @@ redirect_from:
 
 {% include base_path %}
 
-<!-- TODO: put a web version of your CV (without your phone number) at files/cv.pdf and uncomment the next line -->
-<!-- [Download CV (PDF)]({{ base_path }}/files/cv.pdf) -->
+<!-- PDF: build cv/Abdulaziz_Alfaraj_CV_web.tex in the phd-applications repo (no phone number, no GA) and copy it here -->
+[View CV (PDF)]({{ base_path }}/files/Abdulaziz_Alfaraj_CV.pdf){: .btn .btn--inverse target="_blank" rel="noopener"}
 
 Education
 ======
@@ -28,15 +28,14 @@ Research experience
 * **Exact Maximum-Weight Matching in General Graphs**, KFUPM, 08/2025–present
   * Supervisor: Dr. Ahmed Al-Herz
   * Implemented three exact maximum-weight matching algorithms in C++: Edmonds' blossom algorithm organized as in Galil–Micali–Gabow, Gabow's supporting-forest data structures, and the Duan–Pettie–Su Hybrid scaling algorithm for perfect matching
-  * Designed an experimental study of whether Gabow's theoretical data-structure improvements over Edmonds pay off in practice, varying graph family, order, density, and weight range
-  * Used LEMON as an independent correctness oracle
-  * First-author manuscript; arXiv preprint coming soon
+  * Designed a controlled comparison on 99 archive and generated graphs, with up to 55 million vertices, varying graph family, order, density, and weight range, with LEMON as an independent correctness oracle
+  * First-author paper: [arXiv:2611.36531](https://arxiv.org/abs/2611.36531); code on [GitHub](https://github.com/AzizFaraj/maximum-weight-matching)
 
 * **WaveFlow-UIE: Underwater Image Restoration**, KFUPM, 01/2026–05/2026
   * Supervisor: Dr. Muzammil Behzad
   * Built a single-pipeline wavelet-domain flow-matching model with a physics-prior branch; about 4× faster inference than the WF-Diff diffusion baseline, with competitive perceptual quality (LPIPS, FID)
   * Benchmarked against five published methods on six underwater datasets under a unified evaluation protocol
-  * First-author manuscript
+  * First-author paper, submitted to Scientific Reports: [arXiv:2611.15457](https://arxiv.org/abs/2611.15457)
 
 Preprints & manuscripts
 ======

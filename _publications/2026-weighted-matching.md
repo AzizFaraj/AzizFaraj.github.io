@@ -1,11 +1,11 @@
 ---
-title: "An Experimental Evaluation of Maximum-Weight Matching Algorithms: Edmonds, Gabow, and Scaling on General Graphs"
+title: "An Experimental Evaluation of Maximum Weighted Matching Algorithms: Edmonds, Gabow, and Scaling on General Graphs"
 collection: publications
 category: preprints
 permalink: /publication/weighted-matching
-date: 2026-09-20
+date: 2026-11-26
 authors: '<b>Abdulaziz Alfaraj</b>, Ahmed Al-Herz'
-status: 'Manuscript, arXiv preprint coming soon'
+status: 'arXiv preprint <a href="https://arxiv.org/abs/2611.36531">arXiv:2611.36531</a>'
 excerpt: 'Do theoretical data-structure improvements for weighted matching pay off in practice? An experimental comparison of Edmonds, Gabow, and scaling algorithms on general weighted graphs.'
 ---
 
@@ -18,6 +18,12 @@ This paper, advised by Dr. Ahmed Al-Herz at KFUPM, compares three exact implemen
 - **Scaling:** the Hybrid scaling algorithm of Duan, Pettie, and Su for maximum weighted *perfect* matching [6]
 
 We ask whether Gabow's theoretical data-structure improvements over Edmonds lead to practical gains in runtime, memory, or completion, and how graph order, density, weight range, and graph structure affect all three algorithms. LEMON serves as an independent correctness oracle.
+
+On 99 archive and generated graphs with up to 55 million vertices, scaling was up to 11.8× faster than Edmonds on Erdős–Rényi graphs but up to 33× slower on random geometric graphs, and Gabow was faster only on instances designed to favor it.
+
+**Preprint:** [arXiv:2611.36531](https://arxiv.org/abs/2611.36531)
+
+**Code:** [github.com/AzizFaraj/maximum-weight-matching](https://github.com/AzizFaraj/maximum-weight-matching)
 
 ## References
 
