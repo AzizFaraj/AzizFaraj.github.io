@@ -60,8 +60,8 @@
     {% if post.collection == 'publications' %}
       {% if post.arxivurl or post.codeurl %}
         <p class="archive__item-links">
-          {% if post.arxivurl %}<a href="{{ post.arxivurl }}">arXiv</a>{% endif %}
-          {% if post.codeurl %}<a href="{{ post.codeurl }}">Code</a>{% endif %}
+          {% if post.arxivurl %}<a href="{{ post.arxivurl }}"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>{% endif %}
+          {% if post.codeurl %}<a href="{{ post.codeurl }}"><i class="fab fa-github" aria-hidden="true"></i>Code</a>{% endif %}
         </p>
       {% endif %}
     {% endif %}
