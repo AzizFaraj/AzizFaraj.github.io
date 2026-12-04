@@ -1,0 +1,110 @@
+/* ==========================================================================
+   Site customizations (2026-12-04): fonts, headings, paper cards, buttons.
+   Colors live in theme/_default_light.scss and theme/_default_dark.scss.
+   ========================================================================== */
+
+/* Fonts, self-hosted from Fontsource (SIL Open Font License 1.1) */
+@font-face {
+  font-family: "Libertinus Serif";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/libertinus-serif-latin-700-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/inter-latin-500-normal.woff2") format("woff2");
+}
+
+/* Header: white/charcoal bar with a thin line; name in Libertinus, menu in Inter */
+.masthead {
+  border-bottom: 1px solid var(--global-border-color);
+}
+.masthead__menu-item a {
+  font-family: "Inter", $sans-serif;
+  font-weight: 500;
+}
+.masthead__menu-item--lg a {
+  font-size: 1.15em;
+}
+
+/* Name and page headings in Libertinus (the font of ACM papers) */
+.masthead__menu-item--lg a,
+.author__name,
+.page__title,
+.archive__subtitle,
+.page__content h1,
+.page__content h2 {
+  font-family: "Libertinus Serif", Georgia, serif;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.author__name,
+.page__title,
+.archive__subtitle,
+.page__content h1,
+.page__content h2,
+.page__content h3 {
+  color: var(--global-heading-color);
+}
+.page__title {
+  line-height: 1.25;
+}
+
+/* Links: underline on hover only */
+.page__content a,
+.archive a {
+  text-decoration: none;
+}
+.page__content a:hover,
+.archive a:hover {
+  text-decoration: underline;
+}
+
+/* Research list: each paper as a card with an accent bar */
+.list__item .archive__item {
+  border-left: 3px solid var(--global-base-color);
+  padding: 0.2em 0 0.2em 1.1em;
+  margin-bottom: 2em;
+}
+.list__item .archive__item-title {
+  margin-top: 0;
+}
+.archive__item-title {
+  font-size: 1.15em;
+  line-height: 1.35;
+  margin-bottom: 0.4em;
+}
+.archive__item-title a {
+  color: var(--global-heading-color) !important;
+  text-decoration: none !important;
+}
+.archive__item-title a:hover {
+  color: var(--global-base-color) !important;
+}
+.archive__item p {
+  margin: 0.25em 0;
+}
+.archive__item-excerpt {
+  color: var(--global-text-color-light);
+  margin-top: 0.5em !important;
+}
+
+/* Solid, visible buttons (e.g. "View CV (PDF)") */
+.btn--inverse {
+  background: var(--global-base-color) !important;
+  color: #fff !important;
+  border: none !important;
+  text-decoration: none !important;
+  padding: 0.55em 1.1em !important;
+  border-radius: 6px !important;
+}
+html[data-theme="dark"] .btn--inverse {
+  color: #121417 !important;
+}
+.btn--inverse:hover {
+  filter: brightness(1.1);
+}
