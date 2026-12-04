@@ -18,6 +18,7 @@ My current project, advised by Dr. Ahmed Al-Herz, asks whether theoretical data-
 ## News
 
 - **November 2026:** Posted our paper on maximum weighted matching algorithms, with Dr. Ahmed Al-Herz, on [arXiv](https://arxiv.org/abs/2611.36531).
+- **November 2026:** Posted our WaveFlow-UIE paper on underwater image restoration on [arXiv](https://arxiv.org/abs/2611.15457). It is submitted to *Scientific Reports*.
 - **Fall 2026:** Started the M.S. in Computer Science at KFUPM, with graduate courses in combinatorial and approximation algorithms, deep reinforcement learning, and research methods.
 - **May 2026:** Graduated from KFUPM with a B.S. in Computer Science (First Honors).
 - **2025:** Nominated by my department and selected for KFUPM's Emerging Professor Program, which sponsors doctoral study for future KFUPM faculty.
