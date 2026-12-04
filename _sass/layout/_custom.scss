@@ -91,6 +91,10 @@
 .archive__item-title a:hover {
   color: var(--global-base-color) !important;
 }
+/* The theme underlines the title when the pointer is anywhere on the card */
+.archive__item:hover .archive__item-title {
+  text-decoration: none;
+}
 .archive__item p {
   margin: 0.25em 0;
 }
@@ -102,6 +106,30 @@
 .archive__item-excerpt {
   color: var(--global-text-color-light);
   margin-top: 0.5em !important;
+}
+
+/* Research page: small outlined arXiv / Code buttons under each paper */
+.archive__item .archive__item-links {
+  margin-top: 0.7em;
+}
+.archive__item-links a {
+  display: inline-block;
+  margin-right: 0.45em;
+  padding: 0.15em 0.75em;
+  border: 1px solid var(--global-base-color);
+  border-radius: 4px;
+  font-family: "Inter", $sans-serif;
+  font-weight: 500;
+  font-size: 0.8em;
+  color: var(--global-base-color) !important;
+  text-decoration: none !important;
+}
+.archive__item-links a:hover {
+  background: var(--global-base-color);
+  color: #fff !important;
+}
+html[data-theme="dark"] .archive__item-links a:hover {
+  color: #121417 !important;
 }
 
 /* Solid, visible buttons (e.g. "View CV (PDF)") */

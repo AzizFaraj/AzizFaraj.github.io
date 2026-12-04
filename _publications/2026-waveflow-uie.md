@@ -6,6 +6,8 @@ permalink: /publication/waveflow-uie
 date: 2026-09-10
 authors: '<b>Abdulaziz Alfaraj</b>, Mohammed Al Naser, Hassan Al Nasser, Muzammil Behzad'
 status: 'Submitted to Scientific Reports; <a href="https://arxiv.org/abs/2611.15457">arXiv:2611.15457</a>'
+arxivurl: 'https://arxiv.org/abs/2611.15457'
+codeurl: 'https://github.com/BRAIN-Lab-AI/WaveLift-Fast-Frequency-Guided-Underwater-Restoration'
 excerpt: 'A single-pipeline wavelet-domain flow model for underwater image restoration, about 4× faster at inference than a two-stage diffusion baseline.'
 ---
 
