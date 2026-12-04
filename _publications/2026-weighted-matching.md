@@ -13,7 +13,7 @@ excerpt: 'Do theoretical data-structure improvements for weighted matching pay o
 
 Maximum weighted matching in general (non-bipartite) graphs is a classical problem in combinatorial optimization. Its exact algorithms differ in their data structures and asymptotic bounds, but how those differences affect practical performance is much less understood.
 
-This paper, advised by Dr. Ahmed Al-Herz at KFUPM, compares three exact implementations that I wrote in C++:
+This paper, advised by [Dr. Ahmed Al-Herz](https://scholar.google.com/citations?user=Pl68wGUAAAAJ&view_op=list_works&sortby=pubdate) at KFUPM, compares three exact implementations that I wrote in C++:
 
 - **Edmonds:** Edmonds' weighted blossom algorithm [1, 2], organized along the lines of Galil, Micali, and Gabow's O(EV log V) algorithm [3]
 - **Gabow:** the same search, using Gabow's data structures for weighted matching [4, 5]
