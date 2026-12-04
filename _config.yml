@@ -27,7 +27,7 @@ author:
   name             : "Abdulaziz Alfaraj"
   pronouns         : # example: "she/her"
   bio              : "Prospective PhD student in algorithms"
-  location         : "Al Qatif, Saudi Arabia"
+  location         : "Dhahran, Saudi Arabia"
   employer         : "KFUPM"
   uri              : # URL
   email            : "g202185070@kfupm.edu.sa"
@@ -38,7 +38,7 @@ author:
   googlescholar    : "https://scholar.google.com/citations?user=tzX1Gi4AAAAJ"
   inspire-hep      : # URL
   impactstory      : # URL
-  orcid            : # URL
+  orcid            : "https://orcid.org/0009-0003-7714-0052"
   semantic         : # URL
   ssrn             : # URL
   pubmed           : # URL
