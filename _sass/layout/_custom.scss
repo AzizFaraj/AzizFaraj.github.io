@@ -34,8 +34,11 @@
 /* Name and page headings in Libertinus (the font of ACM papers) */
 .masthead__menu-item--lg a,
 .author__name,
+.sidebar .author__name,
 .page__title,
 .archive__subtitle,
+.archive > h1,
+.archive > h2,
 .page__content h1,
 .page__content h2 {
   font-family: "Libertinus Serif", Georgia, serif;
@@ -45,6 +48,8 @@
 .author__name,
 .page__title,
 .archive__subtitle,
+.archive > h1,
+.archive > h2,
 .page__content h1,
 .page__content h2,
 .page__content h3 {
@@ -64,13 +69,14 @@
   text-decoration: underline;
 }
 
-/* Research list: each paper as a card with an accent bar */
-.list__item .archive__item {
+/* Research page: each paper as a card with an accent bar (not the CV page's
+   bulleted paper list, which sits inside a <ul>) */
+.archive > .list__item > .archive__item {
   border-left: 3px solid var(--global-base-color);
   padding: 0.2em 0 0.2em 1.1em;
   margin-bottom: 2em;
 }
-.list__item .archive__item-title {
+.archive > .list__item .archive__item-title {
   margin-top: 0;
 }
 .archive__item-title {
@@ -87,6 +93,11 @@
 }
 .archive__item p {
   margin: 0.25em 0;
+}
+/* CV page: paper titles at the size of the other CV entries */
+.archive ul .archive__item-title {
+  font-size: 1em;
+  margin: 0 0 0.2em;
 }
 .archive__item-excerpt {
   color: var(--global-text-color-light);
