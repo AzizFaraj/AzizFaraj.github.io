@@ -8,7 +8,7 @@ authors: '<b>Abdulaziz Alfaraj</b>, Ahmed Al-Herz'
 status: 'arXiv preprint <a href="https://arxiv.org/abs/2611.36531">arXiv:2611.36531</a>'
 arxivurl: 'https://arxiv.org/abs/2611.36531'
 codeurl: 'https://github.com/AzizFaraj/maximum-weight-matching'
-excerpt: 'Do theoretical data-structure improvements and a scaling algorithm for weighted matching pay off in practice? An experimental comparison of Edmonds, Gabow, and scaling algorithms on general weighted graphs.'
+excerpt: 'Do theoretical data-structure improvements and the Duan–Pettie–Su Hybrid scaling algorithm for weighted matching pay off in practice? An experimental comparison of Edmonds, Gabow, and scaling algorithms on general weighted graphs.'
 ---
 
 Maximum weighted matching in general (non-bipartite) graphs is a classical problem in combinatorial optimization. Its exact algorithms differ in their data structures and asymptotic bounds, but how those differences affect practical performance is much less understood.
@@ -18,6 +18,8 @@ This paper, advised by [Dr. Ahmed Al-Herz](https://scholar.google.com/citations?
 - **Edmonds:** Edmonds' weighted blossom algorithm [1, 2], organized along the lines of Galil, Micali, and Gabow's O(EV log V) algorithm [3]
 - **Gabow:** the same search, using Gabow's data structures for weighted matching [4, 5]
 - **Scaling:** the Hybrid scaling algorithm of Duan, Pettie, and Su for maximum weighted *perfect* matching [6]
+
+To our knowledge, Gabow's data structures and the Duan–Pettie–Su scaling algorithm had not been implemented before.
 
 We ask whether Gabow's theoretical data-structure improvements over Edmonds lead to practical gains in runtime, memory, or completion, and how graph order, density, weight range, and graph structure affect all three algorithms. LEMON serves as an independent correctness oracle.
 
