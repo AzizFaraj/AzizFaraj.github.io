@@ -8,7 +8,7 @@ authors: '<b>Abdulaziz Alfaraj</b>, Ahmed Al-Herz'
 status: 'arXiv preprint <a href="https://arxiv.org/abs/2611.36531">arXiv:2611.36531</a>'
 arxivurl: 'https://arxiv.org/abs/2611.36531'
 codeurl: 'https://github.com/AzizFaraj/maximum-weight-matching'
-excerpt: 'Do theoretical data-structure and scaling improvements for weighted matching pay off in practice? An experimental comparison of Edmonds, Gabow, and scaling algorithms on general weighted graphs.'
+excerpt: 'Do theoretical data-structure improvements and scaling algorithms for weighted matching pay off in practice? An experimental comparison of Edmonds, Gabow, and scaling algorithms on general weighted graphs.'
 ---
 
 Maximum weighted matching in general (non-bipartite) graphs is a classical problem in combinatorial optimization. Its exact algorithms differ in their data structures and asymptotic bounds, but how those differences affect practical performance is much less understood.
